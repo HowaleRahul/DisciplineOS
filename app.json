@@ -1,0 +1,15 @@
+{
+  "expo": {
+    "name": "DisciplineOS",
+    "slug": "disciplineos",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "dark",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    }
+  }
+}
